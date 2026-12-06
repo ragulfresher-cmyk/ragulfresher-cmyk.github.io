@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragul S — Python Developer Resume (ATS Friendly)</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #eef2f7;
+            color: #111827;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+        }
+        .toolbar {
+            max-width: 820px;
+            margin: 20px auto 0;
+            padding: 0 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+        .toolbar a, .toolbar button {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            border: 0;
+        }
+        .btn-back { background: #ffffff; color: #1f2937; border: 1px solid #d1d5db !important; }
+        .btn-print { background: #2563eb; color: #ffffff; }
+        .btn-print:hover { background: #1d4ed8; }
+
+        .resume-sheet {
+            max-width: 820px;
+            margin: 16px auto 40px;
+            background: #ffffff;
+            padding: 40px 44px;
+            box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+            border-radius: 6px;
+        }
+        header {
+            border-bottom: 2px solid #111827;
+            padding-bottom: 12px;
+            margin-bottom: 18px;
+        }
+        h1 {
+            margin: 0 0 4px;
+            font-size: 26px;
+            letter-spacing: 0.5px;
+        }
+        .role-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #1e3a8a;
+            margin: 0 0 6px;
+        }
+        .contact {
+            font-size: 13px;
+            color: #374151;
+            margin: 0;
+        }
+        section { margin-bottom: 16px; }
+        h2 {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #111827;
+            border-bottom: 1px solid #d1d5db;
+            padding-bottom: 3px;
+            margin: 0 0 8px;
+        }
+        p, li { font-size: 13.5px; margin: 0 0 5px; color: #1f2937; }
+        ul { margin: 5px 0 10px; padding-left: 18px; }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .item-title { font-weight: bold; font-size: 14px; color: #111827; }
+        .item-tech { font-size: 12.5px; color: #374151; font-style: italic; margin-bottom: 4px; }
+
+        @media print {
+            body { background: #ffffff; }
+            .toolbar { display: none; }
+            .resume-sheet {
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                max-width: 100%;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <a class="btn-back" href="index.html">&larr; Back to Portfolio</a>
+        <button class="btn-print" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <article class="resume-sheet">
+        <header>
+            <h1>RAGUL S</h1>
+            <p class="role-title">Entry-Level Python Developer (Python &middot; SQL &middot; HTML &middot; CSS)</p>
+            <p class="contact">
+                Phone: +91 8098846370 | Email: ragulap.it@gmail.com | Location: Pallipalayam, Namakkal, Tamil Nadu - 638008<br>
+                GitHub: github.com/ragulfresher-cmyk | Portfolio: ragulfresher-cmyk.github.io
+            </p>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>
+                Detail-oriented BCA graduate (2026) seeking an Entry-Level Python Developer role, with hands-on experience building
+                database-driven web applications using Python, Flask, SQL (SQLite), HTML5, and CSS3. Skilled in relational schema
+                design, CRUD operations, server-side validation, and SQL data verification, strengthened by Software Testing (QA)
+                discipline and AI-assisted development workflows for rapid prototyping and debugging.
+            </p>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Programming &amp; Backend:</strong> Python, Flask, Object-Oriented Programming (OOP) Basics, Form Handling &amp; Routing</li>
+                <li><strong>Databases &amp; SQL:</strong> SQL, SQLite, Table Schema Design, CRUD Queries, Parameterized Filtering (<code>LIKE</code>), Aggregations (<code>COUNT</code>, <code>GROUP BY</code>)</li>
+                <li><strong>Frontend Web Technologies:</strong> HTML5, CSS3, Responsive Layout, Jinja2 Templates</li>
+                <li><strong>Testing &amp; Quality Assurance:</strong> Python <code>unittest</code>, Functional &amp; Regression Testing, Bug Lifecycle Tracking, SQL Data Validation</li>
+                <li><strong>Tools &amp; Workflow:</strong> Git (Version Control), JIRA, AI-Assisted Development &amp; Debugging Tools, VS Code</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <div class="item-header">
+                <span class="item-title">Bug &amp; Defect Tracker Web Application</span>
+                <span>Python &middot; Flask &middot; SQLite &middot; HTML5 &middot; CSS3</span>
+            </div>
+            <div class="item-tech">Full-Stack Defect Lifecycle Management Tool</div>
+            <ul>
+                <li>Built a Python and Flask web application to log, search, filter, update, and delete defects across Open, In Progress, Retesting, and Closed stages.</li>
+                <li>Designed the SQLite schema and implemented parameterized SQL queries and <code>GROUP BY</code> aggregations for real-time status summary counts.</li>
+                <li>Implemented server-side input validation and responsive HTML5/CSS3 templates for desktop and mobile browsers.</li>
+                <li>Created automated <code>unittest</code> test cases using temporary SQLite databases to verify CRUD routes and status filtering.</li>
+            </ul>
+
+            <div class="item-header">
+                <span class="item-title">Student Management System</span>
+                <span>Python &middot; Flask &middot; SQLite &middot; HTML5 &middot; CSS3</span>
+            </div>
+            <div class="item-tech">Database-Driven Student Records Application</div>
+            <ul>
+                <li>Developed a CRUD web application in Python and Flask backed by a local SQLite database for managing student records.</li>
+                <li>Implemented search functionality across student name, email, and course fields using parameterized SQL <code>LIKE</code> queries.</li>
+                <li>Styled responsive list and form interfaces using clean CSS3, semantic HTML5, and flash validation notices.</li>
+            </ul>
+
+            <div class="item-header">
+                <span class="item-title">Student Attendance &amp; Portal Management System (Academic QA Project)</span>
+                <span>SQL &middot; JIRA &middot; Manual Testing &middot; Git</span>
+            </div>
+            <ul>
+                <li>Authored test plans and executed 60+ functional, smoke, and regression test cases across login, attendance tracking, and admin reporting.</li>
+                <li>Logged and tracked 18+ defects in JIRA across 2 retesting cycles and verified attendance record accuracy using SQL queries.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="item-header">
+                <span class="item-title">Bachelor of Computer Applications (BCA)</span>
+                <span>2026</span>
+            </div>
+            <p>Excel College for Commerce and Science</p>
+            <p><strong>Relevant Coursework:</strong> Python Programming, Database Management Systems (SQL), Software Engineering, Software Testing &amp; Quality Assurance</p>
+        </section>
+
+        <section>
+            <h2>Core Strengths &amp; Languages</h2>
+            <ul>
+                <li><strong>Strengths:</strong> Analytical root-cause debugging, clean technical documentation, structured testing mindset, AI-assisted learning &amp; problem solving, teamwork</li>
+                <li><strong>Languages:</strong> Tamil (Native), English (Professional Working Proficiency)</li>
+            </ul>
+        </section>
+    </article>
+</body>
+</html>
