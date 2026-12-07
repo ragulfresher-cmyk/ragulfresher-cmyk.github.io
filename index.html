@@ -9,7 +9,7 @@
 <body>
     <header class="navbar">
         <div class="nav-inner">
-            <a class="brand" href="#top">RAGUL<span>.DEV</span></a>
+            <a class="brand" href="#top">&lt;RAGUL<span>.DEV</span> /&gt;</a>
             <nav class="nav-links" aria-label="Primary navigation">
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
@@ -25,39 +25,57 @@
         <section class="hero">
             <div class="container hero-grid">
                 <div class="hero-copy">
-                    <span class="pill">BCA 2026 &middot; Open to Entry-Level Python Developer Roles</span>
+                    <span class="pill">BCA 2026 &middot; Entry-Level Python &amp; SQL Developer</span>
                     <h1>Hi, I&rsquo;m <span>Ragul S</span>.<br>Python &amp; SQL Developer.</h1>
                     <p class="hero-lead">
-                        I build clean, database-driven web applications using <strong>Python</strong>,
-                        <strong>Flask</strong>, <strong>SQL (SQLite)</strong>, <strong>HTML5</strong>, and
-                        <strong>CSS3</strong> &mdash; combining structured software testing discipline with
-                        AI-assisted development workflows.
+                        Detail-oriented BCA graduate with a strong foundation in <strong>SQL</strong>
+                        (queries, joins, aggregations, database design) and ongoing hands-on learning
+                        in <strong>Python OOP</strong> &mdash; building clean web applications with
+                        <strong>SQLite</strong>, <strong>HTML5</strong>, <strong>CSS3</strong>,
+                        <strong>VS Code</strong>, and AI-assisted tools.
                     </p>
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#projects">Explore Projects</a>
+                        <a class="btn btn-primary" href="#projects">View My Project</a>
                         <a class="btn btn-outline" href="https://github.com/ragulfresher-cmyk" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-                        <a class="btn btn-outline" href="resume.html">Open Printable Resume</a>
+                        <a class="btn btn-outline" href="https://www.linkedin.com/in/ragul-s-96432a454/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                 </div>
 
-                <aside class="hero-card" aria-label="Developer quick summary">
-                    <div class="card-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                        <span class="card-file">developer_profile.py</span>
+                <aside class="workstation" aria-label="Developer workstation preview">
+                    <div class="monitor-frame">
+                        <div class="monitor-webcam" aria-hidden="true"></div>
+                        <div class="monitor-screen">
+                            <div class="ide-titlebar">
+                                <div class="ide-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="ide-tab active">database.py</span>
+                                <span class="ide-tab">report.sql</span>
+                            </div>
+                            <pre class="code-block"><code><span class="kw">class</span> <span class="cls">DatabaseManager</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="arg">self</span>, db_path=<span class="str">"portal.db"</span>):
+        <span class="arg">self</span>.db_path = db_path
+        <span class="arg">self</span>.init_db()
+
+    <span class="kw">def</span> <span class="fn">attendance_summary</span>(<span class="arg">self</span>):
+        <span class="cm"># SQL JOIN + GROUP BY Aggregation</span>
+        <span class="kw">return</span> <span class="str">"""SELECT s.roll_no, s.name,
+            COUNT(a.id) AS total_classes,
+            SUM(a.status = 'Present') AS present
+            FROM students s
+            LEFT JOIN attendance a
+              ON s.id = a.student_id
+            GROUP BY s.id;"""</span></code></pre>
+                            <div class="ide-statusbar">
+                                <span>&#9679; main</span>
+                                <span>Python 3.12 &middot; SQLite3 &middot; UTF-8</span>
+                            </div>
+                        </div>
                     </div>
-                    <pre class="code-block"><code><span class="kw">developer</span> = {
-    <span class="str">"name"</span>: <span class="str">"Ragul S"</span>,
-    <span class="str">"target_role"</span>: <span class="str">"Python Developer"</span>,
-    <span class="str">"degree"</span>: <span class="str">"BCA (2026)"</span>,
-    <span class="str">"core_stack"</span>: [
-        <span class="str">"Python"</span>, <span class="str">"SQL"</span>,
-        <span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>
-    ],
-    <span class="str">"strength"</span>: <span class="str">"QA + Debugging"</span>,
-    <span class="str">"location"</span>: <span class="str">"Namakkal, TN"</span>
-}</code></pre>
+                    <div class="monitor-neck" aria-hidden="true"></div>
+                    <div class="monitor-base" aria-hidden="true"></div>
                 </aside>
             </div>
         </section>
@@ -65,18 +83,19 @@
         <section id="about" class="section">
             <div class="container">
                 <p class="section-eyebrow">ABOUT ME</p>
-                <h2>Bridging Backend Logic with Quality Discipline</h2>
+                <h2>Focused on Clean SQL Data &amp; Python Applications</h2>
                 <div class="about-grid">
                     <p>
                         I am a BCA graduate (2026) from <strong>Excel College for Commerce and Science</strong>,
-                        based in Pallipalayam, Namakkal, Tamil Nadu. Starting with a strong foundation in
-                        Manual QA, JIRA defect tracking, and SQL backend validation, I transitioned into
-                        building full-stack Python web utilities.
+                        based in Pallipalayam, Namakkal, Tamil Nadu. I have built a strong practical command of
+                        <strong>SQL</strong> &mdash; writing queries, joins, subqueries, aggregations, and
+                        relational table schemas.
                     </p>
                     <p>
-                        By pairing core fundamentals in <strong>Python, SQL, HTML, and CSS</strong> with
-                        modern AI-assisted engineering workflows, I focus on writing readable, parameterized
-                        SQL queries, validated forms, and well-tested CRUD applications.
+                        Alongside SQL, I am actively strengthening my <strong>Python and Object-Oriented
+                        Programming (OOP)</strong> skills while building academic web portals using
+                        <strong>HTML5, CSS3, VS Code, GitHub</strong>, and modern AI-assisted development tools
+                        for faster coding and debugging.
                     </p>
                 </div>
             </div>
@@ -85,49 +104,51 @@
         <section id="skills" class="section section-alt">
             <div class="container">
                 <p class="section-eyebrow">TECHNICAL SKILLS</p>
-                <h2>Core Stack &amp; Engineering Toolkit</h2>
+                <h2>Core Stack &amp; Developer Toolkit</h2>
                 <div class="skills-grid">
                     <article class="skill-card">
-                        <h3>Python &amp; Backend</h3>
-                        <p>Building server-side routes, form validation, and modular helpers.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Flask</span>
-                            <span>OOP Basics</span>
-                            <span>CRUD Routing</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card">
                         <h3>SQL &amp; Databases</h3>
-                        <p>Designing schemas, filtering records safely, and aggregating metrics.</p>
+                        <p>Relational schema design, data validation, joins, and report aggregations.</p>
                         <div class="tags">
-                            <span>SQL</span>
-                            <span>SQLite</span>
-                            <span>Parameterized Queries</span>
+                            <span>SQL Queries</span>
+                            <span>JOINs &amp; Subqueries</span>
                             <span>GROUP BY</span>
+                            <span>CRUD</span>
+                            <span>SQLite / DBMS</span>
                         </div>
                     </article>
 
                     <article class="skill-card">
-                        <h3>Frontend Web</h3>
-                        <p>Crafting clean, responsive interfaces without heavy bloat.</p>
+                        <h3>Python &amp; Concepts</h3>
+                        <p>Backend logic, structured modules, and ongoing hands-on OOP practice.</p>
+                        <div class="tags">
+                            <span>Python Core</span>
+                            <span>OOP (Learning)</span>
+                            <span>SQLite3</span>
+                            <span>Problem Solving</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Web Technologies</h3>
+                        <p>Clean semantic layouts and responsive, accessible user interfaces.</p>
                         <div class="tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
-                            <span>Responsive Grid</span>
-                            <span>Jinja2</span>
+                            <span>Responsive Layout</span>
+                            <span>HTML Forms</span>
                         </div>
                     </article>
 
                     <article class="skill-card">
-                        <h3>QA &amp; Workflow</h3>
-                        <p>Verifying behavior with automated tests, version control, and AI tools.</p>
+                        <h3>Tools &amp; Workflow</h3>
+                        <p>Modern coding, version control, automated checks, and AI-assisted debugging.</p>
                         <div class="tags">
+                            <span>VS Code</span>
+                            <span>Git &amp; GitHub</span>
                             <span>unittest</span>
-                            <span>Git</span>
-                            <span>JIRA</span>
-                            <span>AI-Assisted Coding</span>
+                            <span>SDLC Basics</span>
+                            <span>AI Tools</span>
                         </div>
                     </article>
                 </div>
@@ -136,82 +157,38 @@
 
         <section id="projects" class="section">
             <div class="container">
-                <p class="section-eyebrow">PROJECTS</p>
-                <h2>Built Applications &amp; Academic Work</h2>
-                <div class="projects-grid">
+                <p class="section-eyebrow">FEATURED PROJECT</p>
+                <h2>Built Application &amp; Source Code</h2>
+                <div class="projects-grid single-featured">
                     <article class="project-card featured">
-                        <div class="project-top">
-                            <span class="project-type">Full-Stack Web Tool</span>
-                            <span class="project-year">Python &middot; SQLite</span>
+                        <div>
+                            <div class="project-top">
+                                <span class="project-type">Academic Full-Stack Web Application</span>
+                                <span class="project-year">Python (OOP) &middot; SQLite &middot; HTML5 &middot; CSS3</span>
+                            </div>
+                            <h3>Student Attendance &amp; Portal Management System</h3>
+                            <p>
+                                A zero-dependency Python &amp; SQLite web portal featuring role-based
+                                <strong>Student Login</strong> and <strong>Admin Login</strong>, daily subject-wise
+                                attendance entry, student record management, and SQL-aggregated attendance reports.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Designed relational <code>students</code> and <code>attendance</code> tables with <code>FOREIGN KEY (ON DELETE CASCADE)</code> and <code>ON CONFLICT DO UPDATE</code> upserts.</li>
+                                <li>Implemented SQL <code>LEFT JOIN</code> and <code>GROUP BY</code> aggregation queries to compute per-student total classes, present/absent counts, and attendance percentages.</li>
+                                <li>Built clean HTML5/CSS3 templates for Student Dashboard, Admin Console, Attendance Entry, and Filterable Admin Reports.</li>
+                                <li>Verified database operations and end-to-end HTTP login/report flows with an automated <code>unittest</code> suite (4/4 tests passing).</li>
+                            </ul>
+                            <div class="tags">
+                                <span>Python (OOP)</span>
+                                <span>SQLite</span>
+                                <span>SQL JOIN &amp; GROUP BY</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>unittest</span>
+                            </div>
                         </div>
-                        <h3>Bug &amp; Defect Tracker Tool</h3>
-                        <p>
-                            A JIRA-inspired defect lifecycle web app for logging, searching, filtering,
-                            and updating issues across <em>Open</em>, <em>In Progress</em>, <em>Retesting</em>,
-                            and <em>Closed</em> stages with live SQL status summary cards and
-                            <code>unittest</code> integration tests.
-                        </p>
-                        <ul class="project-highlights">
-                            <li>Parameterized SQL filtering &amp; <code>GROUP BY</code> dashboard counts</li>
-                            <li>Server-side validation &amp; responsive status/severity badges</li>
-                            <li>Automated CRUD test suite using temporary SQLite databases</li>
-                        </ul>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Flask</span>
-                            <span>SQLite</span>
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                            <span>unittest</span>
-                        </div>
-                        <a class="project-link" href="https://github.com/ragulfresher-cmyk/Bug-Tracker-Tool" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-type">CRUD Web App</span>
-                            <span class="project-year">Python &middot; SQLite</span>
-                        </div>
-                        <h3>Student Management System</h3>
-                        <p>
-                            A database-backed student directory supporting Create, Read, Update, and Delete
-                            operations with instant search across student names, emails, and courses.
-                        </p>
-                        <ul class="project-highlights">
-                            <li>SQLite persistence with automatic table initialization</li>
-                            <li>Search using parameterized <code>LIKE</code> queries</li>
-                            <li>Clean multi-page HTML forms &amp; flash validation notices</li>
-                        </ul>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Flask</span>
-                            <span>SQLite</span>
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                        </div>
-                        <a class="project-link" href="https://github.com/ragulfresher-cmyk/Student-Management-System" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-type">Academic QA Project</span>
-                            <span class="project-year">SQL &middot; JIRA</span>
-                        </div>
-                        <h3>Student Attendance &amp; Portal System</h3>
-                        <p>
-                            End-to-end manual QA and backend SQL data verification project covering
-                            student login, attendance tracking, and admin reporting workflows.
-                        </p>
-                        <ul class="project-highlights">
-                            <li>Designed &amp; executed 60+ functional, smoke, and regression test cases</li>
-                            <li>Tracked 18+ defects in JIRA across 2 retesting cycles</li>
-                            <li>Verified backend report accuracy with SQL queries</li>
-                        </ul>
-                        <div class="tags">
-                            <span>SQL</span>
-                            <span>JIRA</span>
-                            <span>Manual QA</span>
-                            <span>Git</span>
+                        <div class="project-actions">
+                            <a class="btn btn-primary" href="https://github.com/ragulfresher-cmyk/Student-Attendance-Portal-Management-System" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
                         </div>
                     </article>
                 </div>
@@ -224,10 +201,10 @@
                     <p class="section-eyebrow">EDUCATION</p>
                     <h2>Academic Background</h2>
                     <h3>Bachelor of Computer Applications (BCA)</h3>
-                    <p class="muted">Excel College for Commerce and Science &middot; Graduating 2026</p>
+                    <p class="muted">Excel College for Commerce and Science, Namakkal &middot; 2026 &middot; CGPA: 6.0</p>
                     <p>
                         <strong>Relevant Coursework:</strong> Python Programming, Database Management
-                        Systems (SQL), Software Engineering, Software Testing &amp; Quality Assurance.
+                        Systems (SQL), Web Technologies (HTML/CSS), Software Engineering.
                     </p>
                 </div>
 
@@ -235,9 +212,9 @@
                     <p class="section-eyebrow">STRENGTHS &amp; LANGUAGES</p>
                     <h2>How I Work</h2>
                     <ul class="clean-list">
-                        <li>Analytical root-cause investigation &amp; debugging</li>
-                        <li>Clear documentation &amp; structured regression mindset</li>
-                        <li>Fast prototyping and verification with AI coding tools</li>
+                        <li>Fast learner with strong analytical problem-solving skills</li>
+                        <li>Effective use of AI-assisted tools for coding, debugging, and learning</li>
+                        <li>Adaptable, collaborative, and focused on writing clean, readable code</li>
                         <li><strong>Languages:</strong> Tamil (Native), English (Professional Working Proficiency)</li>
                     </ul>
                 </div>
@@ -248,9 +225,9 @@
             <div class="container contact-card">
                 <div>
                     <p class="section-eyebrow">GET IN TOUCH</p>
-                    <h2>Looking for an Entry-Level Python Developer?</h2>
+                    <h2>Open to Entry-Level Python &amp; SQL Roles</h2>
                     <p class="muted">
-                        Available for full-time fresher roles, internships, and junior Python/SQL developer opportunities.
+                        Available for entry-level developer roles, internships, and junior Python/SQL opportunities.
                     </p>
                 </div>
                 <div class="contact-details">
@@ -261,6 +238,10 @@
                     <a class="contact-item" href="tel:+918098846370">
                         <span>Phone</span>
                         <strong>+91 8098846370</strong>
+                    </a>
+                    <a class="contact-item" href="https://www.linkedin.com/in/ragul-s-96432a454/" target="_blank" rel="noopener noreferrer">
+                        <span>LinkedIn</span>
+                        <strong>linkedin.com/in/ragul-s-96432a454</strong>
                     </a>
                     <a class="contact-item" href="https://github.com/ragulfresher-cmyk" target="_blank" rel="noopener noreferrer">
                         <span>GitHub</span>
@@ -280,6 +261,7 @@
             <span>&copy; 2026 Ragul S &middot; Python &amp; SQL Developer Portfolio</span>
             <div class="footer-links">
                 <a href="https://github.com/ragulfresher-cmyk" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/ragul-s-96432a454/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="resume.html">View ATS Resume</a>
             </div>
         </div>
